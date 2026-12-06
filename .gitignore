@@ -1,0 +1,25 @@
+# Build output
+bin/
+obj/
+artifacts/
+*.user
+
+# Test output
+TestResults/
+coverage.*.xml
+*.lcov
+
+# IDE
+.idea/
+.vs/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Task tracking (per CLAUDE.md)
+TODO.md
+
+# Claude Code local state
+.claude/
